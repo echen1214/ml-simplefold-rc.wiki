@@ -11,3 +11,5 @@
 - different model architectures
 
 - optimizing GPU usage during training
+
+- adapt train.py to allow resuming training from checkpoint
