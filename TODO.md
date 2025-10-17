@@ -12,7 +12,7 @@
   - concat PLM embedding with SimpleFold atom embedding
   - LoRA fine-tune ESM model
 
-- other featurization strategies ($\DeltaE = E^{WT} - E^{Mut}$)
+- other featurization strategies ($\Delta E = E^{WT} - E^{Mut}$)
  
 - change the splitting strategy to work around overfitting
 
