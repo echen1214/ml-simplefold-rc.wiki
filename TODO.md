@@ -14,7 +14,7 @@
 
 - other featurization strategies ($\Delta E = E^{WT} - E^{Mut}$)
  
-- change the splitting strategy to work around overfitting
+- change the splitting strategy to work around overfitting (share results with Chris)
 
 - optimizing GPU usage during training
 
