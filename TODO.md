@@ -11,6 +11,7 @@
 - different model architectures
   - concat PLM embedding with SimpleFold atom embedding
   - LoRA fine-tune ESM model
+  - Dan was interested in throwing a transformer on top of it
 
 - other featurization strategies ($\Delta E = E^{WT} - E^{Mut}$)
  
