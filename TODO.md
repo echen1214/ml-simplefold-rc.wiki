@@ -1,6 +1,11 @@
-- train/test the other proteins
+- [ ] train/test the other proteins
 
-- train/test for the other labels
+- [ ] train/test for the other labels
+  - beta_b doesn't really have much data, it's almost a one shot
+  - the others have different labels
+  - feels like there's not that much to learn working with the other proteins at first, plenty to learn from alpha a
+
+- [ ] read through the compiled abstracts for ideas on hyperparameters
 
 - common config for slurm, lightning platform, ray platform
 
@@ -11,7 +16,7 @@
 - different model architectures
   - concat PLM embedding with SimpleFold atom embedding
   - LoRA fine-tune ESM model
-  - Dan was interested in throwing a transformer on top of it
+  - Dan was interested in throwing a transformer on top of it 
 
 - other featurization strategies ($\Delta E = E^{WT} - E^{Mut}$)
  
