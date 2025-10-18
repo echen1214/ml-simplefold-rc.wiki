@@ -1,7 +1,7 @@
 - [ ] train/test the other proteins
 
 - [ ] train/test for the other labels
-  - beta_b doesn't really have much data, it's almost a one shot
+  - beta_b doesn't really have much data, it's almost like trying to do a zero shot
   - the others have different labels
   - feels like there's not that much to learn working with the other proteins at first, plenty to learn from alpha a
 
