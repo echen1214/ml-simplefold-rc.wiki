@@ -7,7 +7,7 @@
 
 - [ ] read through the compiled abstracts for ideas on hyperparameters
 
-- common config for slurm, lightning platform, ray platform
+- [x] common config for slurm, lightning platform, ray platform
 
 - local osx training possible? 
 
